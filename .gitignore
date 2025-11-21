@@ -1,0 +1,22 @@
+# Python venv
+.venv/
+venv/
+
+# Environment variables
+.env
+*.env
+
+# PyTorch / large libs
+*.dll
+*.so
+*.lib
+
+# Cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Streamlit
+.streamlit/
